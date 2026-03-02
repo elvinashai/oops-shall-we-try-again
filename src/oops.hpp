@@ -1,5 +1,10 @@
-#pragma once
+#ifndef OOPS_HPP
+#define OOPS_HPP
 
 #include <string>
 
-std::string oops();
+int getValidatedInt(int low, int high,
+                    const std::string& prompt,
+                    const std::string& errorMsg);
+
+#endif
